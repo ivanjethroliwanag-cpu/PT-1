@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Personal Blog of Doria/Liwanag">
+  <title>My Personal Blog</title>
+  <link rel="stylesheet" href="styles.css">
+
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: radial-gradient(circle at top left, #0f2027, #203a43, #2c5364);
+      font-family: 'Poppins', sans-serif;
+      color: white;
+      overflow: hidden;
+    }
+
+    .card {
+      text-align: center;
+      background: rgba(255, 255, 255, 0.1);
+      padding: 40px 60px;
+      border-radius: 20px;
+      box-shadow: 0 0 25px rgba(0, 255, 255, 0.3);
+      backdrop-filter: blur(10px);
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+
+    .card:hover {
+      transform: scale(1.05);
+      box-shadow: 0 0 40px rgba(0, 255, 255, 0.6);
+    }
+
+    h1 {
+      font-size: 2.2rem;
+      margin-bottom: 15px;
+      color: #00e5ff;
+    }
+
+    p {
+      font-size: 1.1rem;
+      margin: 8px 0;
+    }
+
+    a {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+      color: #000;
+      background: #00e5ff;
+      padding: 10px 25px;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+    }
+
+    a:hover {
+      background: #fff;
+      color: #0f2027;
+      box-shadow: 0 0 15px #00e5ff;
+    }
+
+    /* Floating glowing orbs for cool background effect */
+    .glow {
+      position: absolute;
+      width: 100px;
+      height: 100px;
+      border-radius: 50%;
+      background: #00e5ff;
+      opacity: 0.15;
+      animation: float 10s infinite ease-in-out;
+    }
+
+    .glow:nth-child(1) {
+      top: 10%;
+      left: 20%;
+      animation-delay: 0s;
+    }
+
+    .glow:nth-child(2) {
+      bottom: 15%;
+      right: 25%;
+      animation-delay: 3s;
+      background: #ff4081;
+    }
+
+    @keyframes float {
+      0%, 100% { transform: translateY(0) scale(1); }
+      50% { transform: translateY(-40px) scale(1.2); }
+    }
+  </style>
+</head>
+<body>
+  <div class="glow"></div>
+  <div class="glow"></div>
+
+  <div class="card">
+    <h1>Contact Me 📞</h1>
+    <p><strong>Mobile:</strong> 09053034163</p>
+    <p><strong>Email:</strong> johncarlo12@gmail.com</p>
+    <a href="mailto:iyhanzshornack@gmail.com">Send Email</a>
+  </div>
+</body>
+</html>
